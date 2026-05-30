@@ -1,0 +1,8 @@
+__MACOSX/
+__pycache__/
+*.pyc
+data/
+experiments/checkpoints/
+experiments/fim.pt
+experiments/*.json
+experiments/*.png
